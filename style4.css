@@ -1,0 +1,50 @@
+.box-1{
+    background-color: blue;
+    height: 50vh;
+    min-height: 700px;
+    overflow-y: auto;
+    border-bottom: 20px solid rgb(35, 150, 185);
+
+}
+.box-1:hover{
+    border-bottom-color: rgb(97, 65, 18);
+}
+ /* p.one{ 
+    padding: 10px;
+} */
+ /* p{
+ width: 500px; 
+    border: 10px solid; 
+}  */
+/* .container{ 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+} */
+ .oneb{ 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+} 
+ p{
+    width: 200px;
+    border: 2px solid;
+    padding: 10px;
+ } 
+ /* .wq{
+    margin: 20px;
+ } */
+/* .one{
+    border-top-left-radius: 80px ;
+    border-radius-top-left: 80px ;
+    border-radius-top-left: 80px ;
+    color: brown;
+} */
+
+/* .pp{
+    height: 100px;
+    width: 100px;
+    background-color: blue;
+    border-radius: 60%;
+} */
